@@ -1,26 +1,17 @@
-<div style="display: flex; justify-content: center; align-items: flex-start; gap: 40px;">
+## Hi 👋, I'm SonderLives
 
-  <!-- 个人介绍 -->
-  <div style="flex: 1; max-width: 45%;">
-    <h1>Hi 👋, I'm SonderLives</h1>
-    <p>喜欢骑行、摄影、听音乐。
+平时写代码，偶尔折腾一些自己感兴趣的东西；
 
-平时写代码，偶尔折腾一些自己感兴趣的东西。
+晚上写点东西——把想不清楚的问题写成文章，写清楚的过程就是想清楚的过程。
 
-喜欢到处走走，看看风景，记录一些日常。<p/>
+其余时间在骑行、摄影、听音乐，到处走走看看风景，记录日常。
 
+<br>
 
+> 写下来，才算真的想过。
 
+## ✦ 在别处
 
-<h2 align="center">Reach me on <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" width="50"></h2>
-<p align="center">
-    <a href="https://blog.csdn.net/qq_65207641?spm=1001.2014.3001.5343" target="_blank">
-        <img src="https://img.shields.io/badge/csdn-CSDN-critical" alt="CSDN">
-    </a>
-</p>
-
-<p align="center">
-<a href="mailto:3107131629@qq.com">
-    <img src="https://img.shields.io/badge/Email-3107131629@qq.com-blue?style=flat&logo=gmail&logoColor=white" alt="Email">
-</a>
-</p>
+- 🏠 网站：[sonderlives.why.vin](https://sonderlives.why.vin)
+- 📮 邮箱：[3107131629@qq.com](mailto:3107131629@qq.com)
+- ✍️ CSDN：[blog.csdn.net/qq_65207641](https://blog.csdn.net/qq_65207641)
