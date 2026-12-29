@@ -8,8 +8,6 @@
 
 <br>
 
-> 写下来，才算真的想过。
-
 ## ✦ 在别处
 
 - 🏠 网站：[sonderlives.why.vin](https://sonderlives.why.vin)
